@@ -1,0 +1,12 @@
+{
+  "name": "mongodb-checkpoint",
+  "version": "1.0.0",
+  "description": "GoMyCode MongoDB CRUD Checkpoint",
+  "main": "run_checkpoint.js",
+  "scripts": {
+    "start": "node run_checkpoint.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
